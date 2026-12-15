@@ -27,7 +27,10 @@
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
 window.mrLoadGa=function(){window['ga-disable-G-P94LMB7QLD']=false;gtag('consent','update',{analytics_storage:'granted'});if(window.mrGaLoaded)return;window.mrGaLoaded=true;
 var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-P94LMB7QLD';document.head.appendChild(s);
-gtag('js',new Date());gtag('config','G-P94LMB7QLD');};
+gtag('js',new Date());gtag('config','G-P94LMB7QLD');
+var v=document.createElement('script');v.async=true;v.src='/web-vitals-5.3.0.js';v.onload=function(){var w=window.webVitals;if(!w)return;
+var f=function(m){window.mrTrack('cwv_'+m.name.toLowerCase()+'_'+({good:'dobre',poor:'zle'}[m.rating]||'stredne'),{value:m.delta,metric_id:m.id,metric_value:m.value,non_interaction:true})};
+w.onLCP(f);w.onINP(f);w.onCLS(f)};document.head.appendChild(v);};
 (function(){var K='mr.src',ok=function(){try{return localStorage.getItem('mr.consent')==='granted'}catch(e){return false}};
 var cut=function(x,n){return String(x||'').slice(0,n||80)},cur=null;
 try{var q=new URLSearchParams(location.search),g=function(k){return cut(q.get(k)).toLowerCase()},r='';
