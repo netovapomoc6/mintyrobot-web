@@ -1,4 +1,4 @@
-/* MintyRobot – chat na webe. Vloženie: <script src="https://mintyrobot.com/chat.js" data-key="…" data-lang="sk" async></script> */
+/* MintyRobot – chat na webe. Vloženie: <script src="https://yanify.com/chat.js" data-key="…" data-lang="sk" async></script> */
 (function () {
   var s = document.currentScript;
   if (!s || window.__mrChat) return;
